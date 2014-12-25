@@ -1,10 +1,10 @@
 Welcome to the RandomPeripherals wiki!
 
 Version 1.3 released!
-View the Changelog here
+View the Changelog here:  
 https://github.com/RSDuck/RandomPeripherals/wiki/Changelog
-Download the Mod here:
-http://www.mediafire.com/download/a15xg8a013m386k/RandomPeripherals-1.3.jar
+Download the Mod here:  
+http://www.mediafire.com/download/a15xg8a013m386k/RandomPeripherals-1.3.jar  
 
 Here are the APIs for the Peripherals:
 
