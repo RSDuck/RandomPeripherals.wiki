@@ -1,0 +1,29 @@
+The Inventory Turtle Upgrade is an Turtle Upgrade which can be used to Read which Items a Turtle holds in his Inventory including the NBT Data on the Items
+
+=== Crafting Recipe ===
+For crafting the Universal Interface simply craft a Turtle and Pumpkin together. <code>turtle.equip</code> also works and the equip program also work.
+
+=== API ===
+==== <code>table help(string)</code> ====
+Get Help about an function
+===== Arguments =====
+# string : the name of the function you need help with
+===== Returns =====
+# table : an help like this
+
+----
+==== <code>table getMethods()</code> ====
+Lists all function of this peripheral
+===== Arguments =====
+===== Returns =====
+# table : An table filled with the names of all function
+
+----
+==== <code>table getStackInSlot()</code> ====
+Returns informations about the current selected slot, this informations includes NBT data of an item so it's possible to read things like the enchantment on an item
+===== Arguments =====
+===== Returns =====
+# table : an table with informations about the current selected item
+
+----
+
