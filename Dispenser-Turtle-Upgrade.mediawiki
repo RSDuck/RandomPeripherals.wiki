@@ -1,0 +1,29 @@
+With the dispenser Turtle Upgrade Turtles can dispense items like an Vanilla Dispenser
+=== Crafting ===
+Put an Dispenser and a Turtle togheter á voila you get your Dispenser Turtle. Certainly you can also use <code>turtle.equip</code> or the equip program
+=== API ===
+==== <code>table help(string)</code> ====
+Get Help about an function
+===== Arguments =====
+# string : the name of the function you need help with
+===== Returns =====
+# table : an help like this
+
+----
+
+==== <code>table getMethods()</code> ====
+Lists all function of this peripheral
+===== Arguments =====
+===== Returns =====
+# table : An table filled with the names of all function
+
+----
+==== <code>bool dispense(string)</code> ====
+Dispenses the current selected item out, just like a Vanilla Dispenser
+===== Arguments =====
+# string : The direction where the projectile will be shooted
+===== Returns =====
+# bool : If the projectile sucefull was shooted
+
+----
+
