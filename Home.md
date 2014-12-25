@@ -3,7 +3,7 @@ Welcome to the RandomPeripherals wiki!
 ###Version 1.3 released!  
 View the Changelog here:  
 https://github.com/RSDuck/RandomPeripherals/wiki/Changelog  
-For Licensing and Modpack stuff look here:
+For Licensing and Modpack stuff look here:  
 https://github.com/RSDuck/RandomPeripherals/blob/master/README.md#license
 Download the Mod here:  
 Requires [Computercraft](http://www.computercraft.info/) and [CoFHCore](http://teamcofh.com/):
