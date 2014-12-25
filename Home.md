@@ -4,8 +4,8 @@ Welcome to the RandomPeripherals wiki!
 View the Changelog here:  
 https://github.com/RSDuck/RandomPeripherals/wiki/Changelog  
 For Licensing and Modpack stuff look here:  
-https://github.com/RSDuck/RandomPeripherals/blob/master/README.md#license
-Download the Mod here:  
+https://github.com/RSDuck/RandomPeripherals/blob/master/README.md#license  
+Download the Mod here: 
 Requires [Computercraft](http://www.computercraft.info/) and [CoFHCore](http://teamcofh.com/):
 http://www.mediafire.com/download/a15xg8a013m386k/RandomPeripherals-1.3.jar  
 
