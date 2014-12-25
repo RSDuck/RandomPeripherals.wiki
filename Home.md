@@ -1,6 +1,6 @@
 Welcome to the RandomPeripherals wiki!
 
-Version 1.3 released!  
+###Version 1.3 released!  
 View the Changelog here:  
 https://github.com/RSDuck/RandomPeripherals/wiki/Changelog  
 Download the Mod here:  
