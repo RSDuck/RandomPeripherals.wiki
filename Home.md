@@ -1,7 +1,10 @@
 Welcome to the RandomPeripherals wiki!
-Perhaps I will create in future a github website but until this happends go to the forum, where you will find the API:
 
-http://www.computercraft.info/forums2/index.php?/topic/20785-mc-1710cc-164-randomperipherals-random-peripherals-just-that-what-is-needed/
+Here are the APIs for the Peripherals:
+
+* [Universal Interface](https://github.com/RSDuck/RandomPeripherals/wiki/Universal-Interface)
+* [Inventory Turtle Upgrade](https://github.com/RSDuck/RandomPeripherals/wiki/Inventory-Turtle-Upgrade)
+* [Dispenser Turtle Upgrade](https://github.com/RSDuck/RandomPeripherals/wiki/Dispenser-Turtle-Upgrade)
 
 Oh here are some Screenshots:
 
