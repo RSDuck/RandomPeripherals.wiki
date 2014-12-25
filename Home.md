@@ -1,5 +1,8 @@
 Welcome to the RandomPeripherals wiki!
 
+You can download the Mod here:
+http://www.mediafire.com/download/a15xg8a013m386k/RandomPeripherals-1.3.jar
+
 Here are the APIs for the Peripherals:
 
 * [Universal Interface](https://github.com/RSDuck/RandomPeripherals/wiki/Universal-Interface)
