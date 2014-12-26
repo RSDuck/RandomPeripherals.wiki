@@ -1,4 +1,4 @@
-The Universal Interface is an block which can be used as proxy for other blocks in situations where a block needs e.g. Energy and Items but only one side is available or when you want to create an Computer controlled Interface for an Machine
+The Universal Interface is an block which can be used as proxy for other blocks in situations where a block needs e.g. Energy and Items but only one side is available or if you want to create an Computer controlled Interface for an Machine.
 
 [[File:universalInterface.png]]
 
