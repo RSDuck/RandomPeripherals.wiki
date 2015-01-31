@@ -3,9 +3,10 @@ Welcome to the RandomPeripherals wiki!
 ####Note to Buildcraft Users:  
 * When you try to use Buildcraft Fluid Pipes to insert an Fluid and I think also Energy you have to use an Iron Pipe otherwise the Universal Interface will output the Fluid/Energy into the same Pipe again. With an Iron Pipe the same thing will happen but it the room where the Fluid/Energy Bounce around is much smaller so with a little bit more Fluid/Energy it will work  
 
-News: 
-###Version 1.3b released!
-###Version 1.3 released!  
+##News: 
+####Version 1.3b released!
+####Version 1.3 released!
+-
 View the Changelog here:  
 https://github.com/RSDuck/RandomPeripherals/wiki/Changelog  
 For Licensing and Modpack stuff look here:  
