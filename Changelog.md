@@ -1,3 +1,12 @@
+* 1.4 "Falco"
+  * Added the hologram projector
+  * The side where the front of an Universal Interface has now a special texture
+  * The Universal Interface can now be used to wrap peripherals just like a Computer
+  * `/iname` or `/itemname` can be used to retrieve informations about the item that the player is currently holding
+  * Countless bugfixes
+  * The UI can fill or drain an exact amount of fluid into an inventory
+  * You can get informations about what fluid is currently in the UI
+  * The energy output and input can be regulated for each side individually.
 * 1.3
   * Added an help system. For more infos simply call the functions `help("getMethods")` and `help("help")`
   * Lots of internal changes how peripherals work
