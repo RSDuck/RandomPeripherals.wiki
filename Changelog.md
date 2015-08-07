@@ -7,6 +7,7 @@
   * The UI can fill or drain an exact amount of fluid into an inventory
   * You can get informations about what fluid is currently in the UI
   * The energy output and input can be regulated for each side individually.
+  * You can add in the config blocks. Every block you add can be used as a peripheral where you can read the NBT data
 * 1.3
   * Added an help system. For more infos simply call the functions `help("getMethods")` and `help("help")`
   * Lots of internal changes how peripherals work
