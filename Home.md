@@ -1,9 +1,10 @@
 Welcome to the RandomPeripherals wiki!
 
-####Note to Buildcraft Users:  
-* When you try to use Buildcraft Fluid Pipes to insert an Fluid and I think also Energy you have to use an Iron Pipe otherwise the Universal Interface will output the Fluid/Energy into the same Pipe again. With an Iron Pipe the same thing will happen but it the room where the Fluid/Energy Bounce around is much smaller so with a little bit more Fluid/Energy it will work  
+####Note
+The wiki will be updated in the next days to 1.4 "Falco" and the downloads can now be found here on Github
 
 ##News: 
+####Version 1.4 released!
 ####Version 1.3b released!
 ####Version 1.3 released!
 -
@@ -13,7 +14,7 @@ For Licensing and Modpack stuff look here:
 https://github.com/RSDuck/RandomPeripherals/wiki/Licensing-stuff  
 Download the Mod here: 
 Requires [Computercraft](http://www.computercraft.info/) and [CoFHCore](http://teamcofh.com/):
-http://www.mediafire.com/download/zjborupp1yrfemb/RandomPeripherals-1.3b.jar  
+https://github.com/RSDuck/RandomPeripherals/releases
 
 Here are the APIs for the Peripherals:
 
