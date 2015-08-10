@@ -4,3 +4,7 @@ The Peripherals:
 * [Inventory Turtle Upgrade](https://github.com/RSDuck/RandomPeripherals/wiki/Inventory-Turtle-Upgrade)
 * [Dispenser Turtle Upgrade](https://github.com/RSDuck/RandomPeripherals/wiki/Dispenser-Turtle-Upgrade)
 * [Hologram Projector](https://github.com/RSDuck/RandomPeripherals/wiki/Hologram-Projector)
+
+Other stuff
+-------
+* [NBT Reading from blocks](https://github.com/RSDuck/RandomPeripherals/wiki/NBT-Reading-from-Blocks)
