@@ -82,3 +82,13 @@ Returns the current velocity
 **** Arguments
 ****  Returns
 1. number The current velocity
+
+** Events **
+The hologram projector has one event, which is triggered when a player click the hologram
+**** Signature
+1. number The button which the player used to click the hologram(0 = Left Click, 1 = Right Click)
+2. number The X-Coordinate of the clicked block
+3. number The Y-Coordinate of the clicked block
+4. number The Z-Coordinate of the clicked block
+5. string The side which was clicked(possible values: bottom, top, north, south, west, east). Note: The value is corrigated when rotated
+6. table The item that the player who clicked the hologram holds.
