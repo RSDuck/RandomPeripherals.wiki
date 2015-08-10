@@ -1,4 +1,6 @@
 The Hologram Projector projects an field of blocks into the air. Note: all functions that take coordinates are zerobased while Lua arrays(and in most cases loops) are onebased(to fill an complete row don't use for 1,8 do instead use for 0,7)
+
+[[https://raw.githubusercontent.com/RSDuck/RandomPeripherals/master/screenshots/projector.png]]
 * API
 *** =table help(string)= 
 Get Help about an function
