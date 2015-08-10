@@ -1,13 +1,11 @@
 Welcome to the RandomPeripherals wiki!
 
-####Note
-The wiki will be updated in the next days to 1.4 "Falco" and the downloads can now be found here on Github
-
 ##News: 
+####The Wiki is now updated
+The wiki is now uptodate
 ####Version 1.4 released!
 ...
 ####Version 1.3b released!
-####Version 1.3 released!
 -
 View the Changelog here:  
 https://github.com/RSDuck/RandomPeripherals/wiki/Changelog  
