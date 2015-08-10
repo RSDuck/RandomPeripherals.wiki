@@ -1,4 +1,4 @@
-The Universally Interface in an Computer controlled proxy for item, fluids and energy. The Fluid Output side automaticlly outputs fluids in adjecent containers
+The Universally Interface in an Computer controlled proxy for item, fluids and energy. All sides are reconfigurable. Note: The Universal Side allows fluid input and output, the fluid input side only allows input. The sides that allow fluid output(Universal and fluid output) output automaticly into adjecent fluid container.
 * API
 *** =table help(string)= 
 Get Help about an function
