@@ -1,22 +1,22 @@
 The Hologram Projector projects an field of blocks into the air. Note: all functions that take coordinates are zerobased while Lua arrays(and in most cases loops) are onebased(to fill an complete row don't use for 1,8 do instead use for 0,7)
 * API
-** #+BEGIN_EXAMPLE table help(string) #+END_EXAMPLE 
+** =table help(string)= 
 Get Help about an function
 *** Arguments
 1. string the name of the function you need help with
 *** Returns
 1. table an help like this
-** #+BEGIN_EXAMPLE table getMethods() #+END_EXAMPLE 
+** =table getMethods()= 
 Lists all function of this peripheral
 *** Arguments
 *** Returns
 1. table An table filled with the names of all function
-** #+BEGIN_EXAMPLE string getDescription() #+END_EXAMPLE 
+** =string getDescription()= 
 Returns an description of the peripheral
 *** Arguments
 *** Returns
 1. string An description what the peripheral does
-** #+BEGIN_EXAMPLE bool setBlock(number, number, number, string) #+END_EXAMPLE 
+** =bool setBlock(number, number, number, string)= 
 Sets the projected block at the specific coordinates
 *** Arguments
 1. number The X-Coordinate of the block, has to be 0 or more and less than 8
@@ -25,7 +25,7 @@ Sets the projected block at the specific coordinates
 4. string The internal name of the block to which it should be set. It's the same name you use in commands
 *** Returns
 1. bool True if the block was sucsessfull set
-** #+BEGIN_EXAMPLE string getBlock(number, number, number) #+END_EXAMPLE 
+** =string getBlock(number, number, number)= 
 Returns the id name of the projected block at the specific coordinates
 *** Arguments
 1. number The X-Coordinate of the block, you want to get, has to be 0 or more and less than 8
@@ -33,7 +33,7 @@ Returns the id name of the projected block at the specific coordinates
 3. number The Z-Coordinate of the block, you want to get, has to be 0 or more and less than 8
 *** Returns
 1. string The id name of the block
-** #+BEGIN_EXAMPLE setMeta(number, number, number, number) #+END_EXAMPLE 
+** =setMeta(number, number, number, number)= 
 Sets the meta data of an projected block at the specified coordinates
 *** Arguments
 1. number The X-Coordinate of the block, you want to set, has to be 0 or more and less than 8
@@ -41,7 +41,7 @@ Sets the meta data of an projected block at the specified coordinates
 3. number The Z-Coordinate of the block, you want to set, has to be 0 or more and less than 8
 4. number The new meta data of the block
 *** Returns
-** #+BEGIN_EXAMPLE number getMeta(number, number, number) #+END_EXAMPLE 
+** =number getMeta(number, number, number)= 
 Returns the meta data of the projected block at the specific coordinates
 *** Arguments
 1. number The X-Coordinate of the block, you want to get the meta data, has to be 0 or more and less than 8
@@ -49,33 +49,33 @@ Returns the meta data of the projected block at the specific coordinates
 3. number The Z-Coordinate of the block, you want to get the meta data, has to be 0 or more and less than 8
 *** Returns
 1. number The meta data of the block
-** #+BEGIN_EXAMPLE draw(table) #+END_EXAMPLE 
+** =draw(table)= 
 Uses the given table to set the blocks of the hologram
 *** Arguments
 1. table An table which contains the following content: {{name=The Block ID, [meta=The Block Meta Data], x=The X-Coordinate, y=The Y-Coordinate, z=The Z-Coordinate}, ...}
 *** Returns
-** #+BEGIN_EXAMPLE clear(string, number) #+END_EXAMPLE 
+** =clear(string, number)= 
 Clears the whole hologram with the given block and metadata
 *** Arguments
 1. string The block to that all blocks should be converted
 2. number The metadata that should be set on all blocks
 *** Returns
-** #+BEGIN_EXAMPLE setRotation(number) #+END_EXAMPLE 
+** =setRotation(number)= 
 Sets the rotation in degrees by the given value. Note: The rotation is only available on the Y-Axis(Up-Down)
 *** Arguments
 1. number The new rotation value
 *** Returns
-** #+BEGIN_EXAMPLE setVelocity(number) #+END_EXAMPLE 
+** =setVelocity(number)= 
 Sets the velocity by the give value. The give value gets added to every tick to the rotation. Note: The rotation is only available on the Y-Axis(Up-Down)
 *** Arguments
 1. number The new velocity value
 *** Returns
-** #+BEGIN_EXAMPLE number getRotation() #+END_EXAMPLE 
+** =number getRotation()= 
 Returns the current rotation
 *** Arguments
 *** Returns
 1. number The current rotation
-** #+BEGIN_EXAMPLE number getVelocity() #+END_EXAMPLE 
+** =number getVelocity()= 
 Returns the current velocity
 *** Arguments
 *** Returns
