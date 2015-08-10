@@ -1,3 +1,6 @@
+* 1.4b
+  * Bug fixes
+  * The hologram can now be rotated
 * 1.4 "Falco"
   * Added the hologram projector
   * The side where the front of an Universal Interface has now a special texture
