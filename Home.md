@@ -1,6 +1,8 @@
 Welcome to the RandomPeripherals wiki!
 
 ##News: 
+####Version 1.4c released!
+Time for a bug fix update!
 ####Version 1.4b released!
 This version includes some bug fixes(including the crash when clicking with empty hand on the hologram) and the possibility to rotate the hologram
 ####The Wiki is now updated
