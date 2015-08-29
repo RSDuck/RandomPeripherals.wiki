@@ -27,6 +27,16 @@ Sets the projected block at the specific coordinates
 4. string The internal name of the block to which it should be set. It's the same name you use in commands
 ****  Returns
 1. bool True if the block was sucsessfull set
+*** =bool setBlockMeta(number, number, number, string, number)= 
+Sets the projected block at the specific coordinates and it's metadata
+**** Arguments
+1. number The X-Coordinate of the block, has to be 0 or more and less than 8
+2. number The Y-Coordinate of the block, has be 0 or moreand less than 8
+3. number The Z-Coordinate of the block, has to be more than 0 and less than 8
+4. string The internal name of the block to which it should be set. It's the same name you use in commands
+5. number The new metadata of that block
+****  Returns
+1. bool True if the block was sucsessfull set
 *** =string getBlock(number, number, number)= 
 Returns the id name of the projected block at the specific coordinates
 **** Arguments
@@ -91,4 +101,5 @@ The hologram projector has one event, which is triggered when a player click the
 3. =number= The Y-Coordinate of the clicked block
 4. =number= The Z-Coordinate of the clicked block
 5. =string= The side which was clicked(possible values: bottom, top, north, south, west, east). Note: The value is corrigated when rotated
+5. =string= The way the projector is wrapped to the computer
 6. =table= The item that the player who clicked the hologram holds.
