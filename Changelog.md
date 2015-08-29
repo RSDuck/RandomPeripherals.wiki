@@ -1,3 +1,10 @@
+* 1.4c
+  * Fixed crashes becauese recursive peripheral detaching when breaking to one of two UIs which stand together UIs only recognise attached peripheral when breaking and replacing them
+  * Startup crashes on servers
+  * Increased the performance of hologram projectors(they are using now display lists!)
+  * The hologram touch events includes now also informations where the hologram projectors is located
+  * Fixed that UIs only recognise neighbor peripheral when breaking and replacing them
+  * Added the method `setBlockMeta` to the Hologram Projector. It can be used to set a block and it's metadata with one function
 * 1.4b
   * Bug fixes
   * The hologram can now be rotated
