@@ -1,7 +1,7 @@
 * 1.4d
   * Projected transparent blocks render with transparency
   * Hologram Projector can't be placed down if there is not one block space above them
-  * Partly fixed(probably that what my fault) asiekierka/Computronics#160
+  * Partly fixed(probably that which was my fault) asiekierka/Computronics#160
   * Maybe something I don't remember but I think that is everything
 * 1.4c
   * Fixed crashes becauese recursive peripheral detaching when breaking to one of two UIs which stand together UIs only recognise attached peripheral when breaking and replacing them
