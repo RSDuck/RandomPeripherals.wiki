@@ -1,3 +1,7 @@
+* 1.5 Beta 1
+  * Added the Interdimensional File Synchroninator
+  * Added the generation of icon maps
+  * Fixed issue #9
 * 1.4d
   * Projected transparent blocks render with transparency
   * Hologram Projector can't be placed down if there is not one block space above them
