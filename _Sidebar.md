@@ -8,3 +8,4 @@ The Peripherals:
 Other stuff
 -------
 * [NBT Reading from blocks](https://github.com/RSDuck/RandomPeripherals/wiki/NBT-Reading-from-Blocks)
+* [Interdimensional File Synchroninator](https://github.com/RSDuck/RandomPeripherals/wiki/Interdimensional-File-Synchroninator)
